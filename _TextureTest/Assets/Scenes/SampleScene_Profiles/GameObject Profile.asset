@@ -27,7 +27,7 @@ MonoBehaviour:
     value: 480
   ColorDepth:
     overrideState: 1
-    value: 0.509
+    value: 0.589
   DitherPattern:
     overrideState: 1
     value: {fileID: 2800000, guid: 88e26117924f1a04681fc1dceadd49e8, type: 3}
@@ -40,7 +40,7 @@ MonoBehaviour:
     value: 0.75
   DitherIntensity:
     overrideState: 1
-    value: 0.15
+    value: 0.628
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
